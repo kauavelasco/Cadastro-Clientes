@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137026207996",
+    "project_id": "cadastroclientes-f45f1",
+    "storage_bucket": "cadastroclientes-f45f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137026207996:android:e492b113ddb9e5f999d779",
+        "android_client_info": {
+          "package_name": "com.kaua.cadastroclientes.cadastro_clientes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuT42-1IusoaY0oFSR_fzj1ssaO_PbQfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
